@@ -1,0 +1,34 @@
+[project]
+site_url = "https://dengbowang.github.io/circuit-notebook-zensical/"
+site_name = "电路手记"
+site_description = "立方体Cube的电子硬件笔记：经典电路、PCB 实战与 EDA 工具"
+site_author = "立方体Cube"
+docs_dir = "docs"
+site_dir = "dist"
+nav = [{ "首页" = "index.md" }, { "文章" = ["blog/index.md"] }, { "关于" = "about.md" }]
+extra_css = ["stylesheets/cube.css"]
+
+[project.theme]
+language = "zh"
+features = ["navigation.top", "search.highlight"]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "indigo"
+accent = "cyan"
+toggle.icon = "material/weather-night"
+toggle.name = "切换深色模式"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "indigo"
+accent = "cyan"
+toggle.icon = "material/weather-sunny"
+toggle.name = "切换浅色模式"
+
+[project.plugins.search]
+
+[project.plugins.blog]
+post_url_format = "{slug}"
+
+
