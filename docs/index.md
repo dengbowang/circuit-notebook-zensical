@@ -18,3 +18,9 @@
 [查看全部文章](blog/index.md)
 
 
+## 《每天看懂一个经典电路》精选
+
+- [第 034 集｜SEPIC：6–24 V 怎么稳成 12 V？](blog/posts/episode-034-sepic.md)
+- [第 063 集｜双向电流采样：为什么 50 A 会读成 60 A？](blog/posts/episode-063-current-sense.md)
+- [第 066 集｜电池预充：为什么充到 95% 还有浪涌？](blog/posts/episode-066-precharge.md)
+
